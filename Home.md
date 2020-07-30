@@ -1,6 +1,6 @@
 # Welcome to the Guardians Mod wiki!
 
-## Current status 2.2
+## Current status 2.2.4
 ## Approaching 20,000 downloads
 ## Team size : 1
 
