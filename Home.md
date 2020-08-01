@@ -12,7 +12,7 @@ Also adds Much necessary Post-Moonlord content as well as a unique damage class.
 Currently the team only consists of me and my quality of spriting is poor so any recruits much welcome.
 Also balancing is slow and any testers will be happily welcomed.
 
-https://discord.gg/5Vt5K4r
+https://discord.gg/nZEc4ar
 
 Link to my discord server
 
